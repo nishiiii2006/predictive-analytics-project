@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2,MAPE_%
+Linear Regression,7897.41,9809.86,0.884,3.864
+Ridge Regression,8959.421,10954.139,0.855,4.443
+Gradient Boosting,20281.842,22600.233,0.383,9.546
+Random Forest,25175.687,27467.609,0.088,12.024
